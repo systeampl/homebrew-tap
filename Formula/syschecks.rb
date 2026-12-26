@@ -5,27 +5,27 @@
 class Syschecks < Formula
   desc "Operational CLI for SysChecks uptime monitoring, on-call and incidents"
   homepage "https://syschecks.com/docs/cli"
-  version "0.6.0"
+  version "0.7.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/systeampl/syschecks-cli/releases/download/v0.6.0/syschecks_0.6.0_darwin_amd64.tar.gz"
-      sha256 "8c22074074894d17b2fecc2060bddbcc52da6939830fb9671f583f77b958356b"
+      url "https://github.com/systeampl/syschecks-cli/releases/download/v0.7.0/syschecks_0.7.0_darwin_amd64.tar.gz"
+      sha256 "53ab7865d6ceda6266ff2f564d8ee1e7eae98f8ec25411b1908fe2ef8321261e"
     end
     on_arm do
-      url "https://github.com/systeampl/syschecks-cli/releases/download/v0.6.0/syschecks_0.6.0_darwin_arm64.tar.gz"
-      sha256 "beb420468c734f998159b3451082401bbe3e833e644f463d048b00e61b8fa84a"
+      url "https://github.com/systeampl/syschecks-cli/releases/download/v0.7.0/syschecks_0.7.0_darwin_arm64.tar.gz"
+      sha256 "a57baa4eb865627b65514632dd259c9098dcff06f3a58e6f708873a24098fefe"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/systeampl/syschecks-cli/releases/download/v0.6.0/syschecks_0.6.0_linux_amd64.tar.gz"
-      sha256 "e647d5d505e6a36bed3adede784bdc81a488971ecda6d9cb5b6ac19933576c92"
+      url "https://github.com/systeampl/syschecks-cli/releases/download/v0.7.0/syschecks_0.7.0_linux_amd64.tar.gz"
+      sha256 "422e6b4cf0680102ddc0c32e8f334269dc37f360652e18703dd452c3eaa1c806"
     end
     on_arm do
-      url "https://github.com/systeampl/syschecks-cli/releases/download/v0.6.0/syschecks_0.6.0_linux_arm64.tar.gz"
-      sha256 "bf825301d9977f50f5da37390ab23bd4855a158e4b5ab921aa365c8e1bf81b18"
+      url "https://github.com/systeampl/syschecks-cli/releases/download/v0.7.0/syschecks_0.7.0_linux_arm64.tar.gz"
+      sha256 "6b3c3399ef291ac3eafe02e83bd7da2ec54071f78af6d3779fbf9569baee4347"
     end
   end
 
